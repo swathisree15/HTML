@@ -1,0 +1,40 @@
+h1{
+    color:blue;
+    background-color: yellow;
+    display: inline-block;
+    text-align: center;
+    margin: 5px;
+    padding: 10px;
+    font-family: Cambria;
+    text-decoration: underline;
+    text-transform: uppercase;
+    word-spacing: 10px;
+    letter-spacing: 5px;
+    line-height:1;
+    font-size: 22px;
+    font-weight: bolder;
+    font-style:initial;
+    background-image: url("HTML media/swathi.jpeg");
+    background-repeat: repeat-x;
+
+
+
+
+
+
+
+}
+p{
+    color:brown;
+    text-align: center;
+    margin: 5px;
+    padding: 10px auto;
+    font-family: 'Gill Sans';
+
+
+
+}
+body{
+    background-image: url("HTML media/swathi.jpeg");
+    background-repeat: no-repeat;
+}
